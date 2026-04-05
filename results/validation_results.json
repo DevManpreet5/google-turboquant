@@ -1,0 +1,49 @@
+{
+  "clustering": {
+    "ari_full": 0.2596085776609476,
+    "ari_quant": 0.2675652829631834,
+    "ari_preservation": 1.0306488536469984,
+    "nmi_full": 0.4194982351183855,
+    "nmi_quant": 0.4327453635477246,
+    "nmi_preservation": 1.0315785081326996
+  },
+  "homologs": {
+    "hemoglobin": {
+      "spearman_correlation": 0.9990279027902789,
+      "mean_similarity_full": 0.8915719389915466,
+      "mean_similarity_quant": 0.8837966918945312
+    },
+    "insulin": {
+      "spearman_correlation": 0.9983798379837983,
+      "mean_similarity_full": 0.8872361183166504,
+      "mean_similarity_quant": 0.8797498941421509
+    },
+    "cytochrome_c": {
+      "spearman_correlation": 0.9990279027902789,
+      "mean_similarity_full": 0.8892982602119446,
+      "mean_similarity_quant": 0.881568193435669
+    }
+  },
+  "retrieval": {
+    "PF00069": {
+      "description": "Protein kinase domain",
+      "retrieval_overlap": 0.9
+    },
+    "PF00089": {
+      "description": "Trypsin (serine protease)",
+      "retrieval_overlap": 1.0
+    },
+    "PF00096": {
+      "description": "Zinc finger C2H2 type",
+      "retrieval_overlap": 0.8
+    },
+    "PF00104": {
+      "description": "Ligand-binding domain of nuclear receptor",
+      "retrieval_overlap": 0.8
+    },
+    "PF00106": {
+      "description": "Short-chain dehydrogenase",
+      "retrieval_overlap": 0.7
+    }
+  }
+}
