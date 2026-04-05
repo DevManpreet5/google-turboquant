@@ -1,0 +1,28 @@
+[
+  {
+    "method": "full_precision",
+    "bits_per_dim": 32,
+    "recall@1": 1.0,
+    "recall@10": 1.0,
+    "search_time": 14.059198141098022,
+    "size_mb": 439.453125
+  },
+  {
+    "method": "faiss_pq_4bit",
+    "bits_per_dim": 0.8,
+    "recall@1": 0.5096,
+    "recall@10": 0.5916300000000001,
+    "train_time": 1.1769485473632812,
+    "search_time": 9.955589056015015,
+    "size_mb": 11.064453125
+  },
+  {
+    "method": "faiss_pq_8bit",
+    "bits_per_dim": 1.6,
+    "recall@1": 0.6247,
+    "recall@10": 0.71908,
+    "train_time": 5.7863099575042725,
+    "search_time": 3.568330764770508,
+    "size_mb": 23.22265625
+  }
+]
