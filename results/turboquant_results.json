@@ -6,11 +6,11 @@
     "gap_from_optimal": 0.09576325863599777,
     "recall@1": 0.6602,
     "recall@10": 0.75349,
-    "quantize_time": 1.383815050125122,
-    "search_time": 14.143082857131958,
+    "quantize_time": 1.4075500965118408,
+    "search_time": 14.058276891708374,
     "original_size_mb": 439.453125,
-    "quantized_size_mb": 110.20660400390625,
-    "compression_ratio": 3.987538940809969
+    "quantized_size_mb": 27.80914306640625,
+    "compression_ratio": 15.802469135802468
   },
   {
     "bit_width": 3,
@@ -19,11 +19,11 @@
     "gap_from_optimal": 0.11338195949792862,
     "recall@1": 0.7057,
     "recall@10": 0.8151400000000001,
-    "quantize_time": 1.8416287899017334,
-    "search_time": 14.136028289794922,
+    "quantize_time": 2.4083425998687744,
+    "search_time": 14.06945538520813,
     "original_size_mb": 439.453125,
-    "quantized_size_mb": 110.20660400390625,
-    "compression_ratio": 3.987538940809969
+    "quantized_size_mb": 41.54205322265625,
+    "compression_ratio": 10.578512396694215
   },
   {
     "bit_width": 4,
@@ -32,10 +32,10 @@
     "gap_from_optimal": 0.1184421181678772,
     "recall@1": 0.7729,
     "recall@10": 0.8658400000000002,
-    "quantize_time": 2.520244836807251,
-    "search_time": 14.08583402633667,
+    "quantize_time": 2.523529529571533,
+    "search_time": 14.016578197479248,
     "original_size_mb": 439.453125,
-    "quantized_size_mb": 110.20660400390625,
-    "compression_ratio": 3.987538940809969
+    "quantized_size_mb": 55.27496337890625,
+    "compression_ratio": 7.950310559006211
   }
 ]

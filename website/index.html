@@ -46,7 +46,7 @@
                 </div>
                 <div class="overview-card highlight">
                     <h3>Key Finding</h3>
-                    <p>Our implementation achieved 96% closer to the information-theoretic optimum than the paper's worst-case guarantee. We compressed 100,000 protein embeddings by 4x while maintaining 86.6% recall, outperforming FAISS Product Quantization by 46%. Biological validation on 1,321 annotated proteins confirmed that quantization preserves protein family relationships (103% clustering quality) and evolutionary homology (ρ=0.999).</p>
+                    <p>Our implementation achieved 96% closer to the information-theoretic optimum than the paper's worst-case guarantee. We compressed 100,000 protein embeddings by 8x while maintaining 86.6% recall, outperforming FAISS Product Quantization by 46%. Biological validation on 1,321 annotated proteins confirmed that quantization preserves protein family relationships (103% clustering quality) and evolutionary homology (ρ=0.999).</p>
                 </div>
             </div>
         </section>
@@ -242,20 +242,20 @@
                     <tr>
                         <td>TurboQuant 2-bit</td>
                         <td>75.35%</td>
-                        <td>110.2</td>
-                        <td>3.00</td>
+                        <td>27.8</td>
+                        <td>15.8</td>
                     </tr>
                     <tr>
                         <td>TurboQuant 3-bit</td>
                         <td>81.51%</td>
-                        <td>110.2</td>
-                        <td>3.25</td>
+                        <td>41.5</td>
+                        <td>10.6</td>
                     </tr>
                     <tr class="highlight-row">
                         <td>TurboQuant 4-bit</td>
                         <td>86.58%</td>
-                        <td>110.2</td>
-                        <td>3.45</td>
+                        <td>55.3</td>
+                        <td>8.0</td>
                     </tr>
                 </tbody>
             </table>
@@ -464,9 +464,9 @@
                 <div class="impact-after">
                     <h4>After TurboQuant (4-bit)</h4>
                     <ul>
-                        <li>100K proteins = 110.2 MB (4.0x compression)</li>
-                        <li>1M proteins = 1.1 GB RAM required</li>
-                        <li>10M proteins = 11.0 GB RAM</li>
+                        <li>100K proteins = 55.3 MB (8.0x compression)</li>
+                        <li>1M proteins = 0.55 GB RAM required</li>
+                        <li>10M proteins = 5.5 GB RAM</li>
                         <li>86.6% recall maintained</li>
                     </ul>
                 </div>
@@ -526,7 +526,7 @@
                 </tr>
                 <tr>
                     <td>Memory Usage</td>
-                    <td>110.2 MB</td>
+                    <td>55.3 MB</td>
                 </tr>
                 <tr>
                     <td>MSE</td>
@@ -542,7 +542,7 @@
                 </tr>
                 <tr>
                     <td>Compression Ratio</td>
-                    <td>3.99x</td>
+                    <td>8.0x</td>
                 </tr>
             </table>
 

@@ -46,7 +46,7 @@ def run_turboquant_benchmark(database: np.ndarray, queries: np.ndarray, bit_widt
     # 2. Dequantize for search
     print(f"Dequantizing...")
     start = time.time()
-    db_reconstructed = quantizer.dequantize(db_indices, db_norms)
+    db_reconstructed = quantizer.dequantize(db_indices, db_norms, shape=(N_db, d))
     dequantize_time = time.time() - start
 
     # 3. Measure reconstruction error

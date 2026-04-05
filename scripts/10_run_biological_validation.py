@@ -43,7 +43,7 @@ def quantize_embeddings(embeddings, bits=4):
     indices, norms = quantizer.quantize(embeddings)
 
     # Dequantize
-    embeddings_dequant = quantizer.dequantize(indices, norms)
+    embeddings_dequant = quantizer.dequantize(indices, norms, shape=(N, d))
 
     print(f"  Quantized shape: {indices.shape}")
     print(f"  Dequantized shape: {embeddings_dequant.shape}")
