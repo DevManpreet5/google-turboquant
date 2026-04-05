@@ -41,12 +41,6 @@ data/
 *.pkl
 *.pickle
 
-# Results
-results/
-!results/.gitkeep
-*.png
-*.pdf
-*.csv
 
 # Jupyter
 .ipynb_checkpoints/
