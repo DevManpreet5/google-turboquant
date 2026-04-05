@@ -78,6 +78,30 @@ header .meta .separator {
     color: var(--border-color);
 }
 
+header .meta .organization-badge {
+    background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+    color: #ffffff;
+    padding: 0.4rem 1rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.3px;
+    box-shadow: 0 2px 8px rgba(88, 166, 255, 0.3);
+    border: 1px solid rgba(88, 166, 255, 0.4);
+}
+
+/* Organization name in content */
+.organization-name {
+    color: var(--accent-blue);
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+    background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
 /* Navigation */
 .sticky-nav {
     position: sticky;
